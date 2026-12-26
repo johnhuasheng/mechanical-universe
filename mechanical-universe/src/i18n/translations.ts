@@ -1,0 +1,96 @@
+import type { Locale } from '../types/museum';
+
+export const UI_TEXT = {
+  appTitle: { zh: '机械万象', en: 'MECHANICAL UNIVERSE' },
+  appSubtitle: {
+    zh: '数字工业机械拆解与运动仿真博物馆',
+    en: '3D Industrial Machinery Disassembly & Kinematics Museum',
+  },
+  searchPlaceholder: {
+    zh: '搜索展品或机械零件 (如：太阳轮、曲轴、定子)...',
+    en: 'Search exhibits or parts (e.g. Sun Gear, Crankshaft, Stator)...',
+  },
+  modes: {
+    explore: { zh: '自由探索', en: 'Free Explore' },
+    assembly: { zh: '虚拟装配', en: 'Virtual Assembly' },
+    cruise: { zh: '自动巡航', en: 'Auto Cruise' },
+  },
+  quality: {
+    label: { zh: '渲染画质', en: 'Graphics' },
+    low: { zh: '低 (节能)', en: 'Low' },
+    medium: { zh: '中 (均衡)', en: 'Medium' },
+    high: { zh: '高 (RTX推荐)', en: 'High' },
+    ultra: { zh: '极高 (4K影棚)', en: 'Ultra 4K' },
+  },
+  leftPanel: {
+    halls: { zh: '展馆与设备目录', en: 'Exhibition Halls & Catalog' },
+    partTree: { zh: '机械装配结构树', en: 'Assembly Part Tree' },
+    partFilter: { zh: '筛选当前设备零件...', en: 'Filter parts...' },
+    readyBadge: { zh: '完整可交互', en: 'INTERACTIVE' },
+    plannedBadge: { zh: '待完善', en: 'PLANNED' },
+    showAll: { zh: '全部显示', en: 'Show All' },
+    clearSelection: { zh: '取消选择', en: 'Clear Sel' },
+    isolateSelected: { zh: '单独观察所选', en: 'Isolate Selected' },
+    exitIsolate: { zh: '退出单独观察', en: 'Restore All' },
+  },
+  rightPanel: {
+    knowledgeTab: { zh: '工程知识库', en: 'Knowledge' },
+    paramsTab: { zh: '工程参数与计算', en: 'Parameters' },
+    partInspectTab: { zh: '选中零件详情', en: 'Part Spec' },
+    noPartSelected: {
+      zh: '在 3D 视口或左侧结构树中单击零件（支持 Ctrl 多选、双击聚焦），查看材料、功能、失效形式与装配关系。',
+      en: 'Click a part in the 3D viewport or part tree (Ctrl-click multi-select, double-click to focus) to inspect material, function, failure modes & assembly relations.',
+    },
+    structure: { zh: '机械结构', en: 'Mechanical Structure' },
+    principle: { zh: '工作原理', en: 'Working Principle' },
+    functionDesc: { zh: '核心功能', en: 'Primary Function' },
+    material: { zh: '常用工程材料', en: 'Engineering Material' },
+    relations: { zh: '装配与传动关系', en: 'Assembly & Coupling' },
+    applications: { zh: '典型工程应用', en: 'Industrial Applications' },
+    failureModes: { zh: '常见失效形式', en: 'Common Failure Modes' },
+    formulas: { zh: '核心工程计算公式', en: 'Engineering Formulas' },
+    references: { zh: '工程参考资料与标准', en: 'Standards & References' },
+    userInputBadge: { zh: '用户设定值', en: 'User Input' },
+    kinematicBadge: { zh: '精确运动学计算', en: 'Kinematic Exact' },
+    indicativeBadge: { zh: '原理示意参数', en: 'Indicative Model' },
+    resetParams: { zh: '恢复额定工况参数', en: 'Reset Rated Params' },
+  },
+  bottomBar: {
+    explodeTitle: { zh: '爆炸拆解控制', en: 'Explosion Control' },
+    motionTitle: { zh: '运动学仿真', en: 'Kinematics' },
+    sectionTitle: { zh: '多平面剖切与透视', en: 'Section & X-Ray' },
+    explodeModes: {
+      axial: { zh: '轴向拆解', en: 'Axial' },
+      radial: { zh: '径向拆解', en: 'Radial' },
+      layered: { zh: '分层拆解', en: 'Layered' },
+      modular: { zh: '功能模块', en: 'Modular' },
+      sequence: { zh: '装配顺序', en: 'Sequence' },
+      isolated: { zh: '指定单件', en: 'Selected Part' },
+    },
+    autoExplode: { zh: '自动拆解', en: 'Explode' },
+    autoAssemble: { zh: '自动组装', en: 'Assemble' },
+    stepForward: { zh: '单步拆解', en: 'Step +' },
+    stepBack: { zh: '单步组装', en: 'Step -' },
+    shellXray: { zh: '外壳透明', en: 'Shell X-Ray' },
+    hideShell: { zh: '隐藏外壳', en: 'Hide Shell' },
+    globalOpacity: { zh: '整机不透明度', en: 'Opacity' },
+    labelsToggle: { zh: '追踪标签', en: '3D Labels' },
+    autoRotate: { zh: '自动旋转', en: 'Turntable' },
+    orthoCamera: { zh: '正交相机', en: 'Orthographic' },
+    perspCamera: { zh: '透视相机', en: 'Perspective' },
+    sectionCap: { zh: '剖面金属填充', en: 'Stencil Cap' },
+    customPlane: { zh: '自定义斜剖面', en: 'Angled Cut' },
+  },
+  views: {
+    iso: { zh: '等轴测', en: 'ISO' },
+    front: { zh: '正视', en: 'Front' },
+    side: { zh: '侧视', en: 'Side' },
+    top: { zh: '俯视', en: 'Top' },
+    focus: { zh: '局部放大', en: 'Zoom Fit' },
+    fullscreen: { zh: '全屏沉浸', en: 'Fullscreen' },
+  },
+} as const;
+
+export function tText(item: { zh: string; en: string }, locale: Locale): string {
+  return item[locale];
+}

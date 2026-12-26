@@ -1,0 +1,171 @@
+{
+  "project": "机械万象 — Mechanical Universe",
+  "generated_at": "2026-12-03T14:57:35.790337+00:00",
+  "pipeline": "Blender 5.2 LTS Headless CAD & Parametric BMesh Pipeline",
+  "assets": [
+    {
+      "exhibit_id": "robot-6axis",
+      "title_zh": "六轴串联工业机器人 (IRB-2400 混合精密总成)",
+      "title_en": "6-Axis Articulated Industrial Robot (IRB-2400 Hybrid Assembly)",
+      "glb_path": "/models/robot-6axis.glb",
+      "source_type": "Open-Source Industrial CAD + Parametric Internal Drivetrain",
+      "upstream_project": "ROS-Industrial abb_irb2400_support (Southwest Research Institute)",
+      "upstream_url": "https://github.com/ros-industrial/abb/tree/kinetic-devel/abb_irb2400_support",
+      "spdx_license": "Apache-2.0",
+      "attribution": "Dan Solomon (Southwest Research Institute) — ROS-Industrial Consortium; internal RV/harmonic reducers, AC servo motors & pneumatic gripper generated parametrically under MIT.",
+      "verified_files": [
+        {
+          "relative_path": "package.xml",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/package.xml",
+          "size_bytes": 1850,
+          "sha256": "23a8d7547513629371510d6f1d05d0c4b37c545cdaff595fa55a514f5915c580"
+        },
+        {
+          "relative_path": "urdf/irb2400_macro.xacro",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/urdf/irb2400_macro.xacro",
+          "size_bytes": 6741,
+          "sha256": "5e9ced4daa7af440ae2ae42dc9450279f68e397ab70230cda337fdb65c97282c"
+        },
+        {
+          "relative_path": "meshes/irb2400/visual/base_link.dae",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/visual/base_link.dae",
+          "size_bytes": 62374,
+          "sha256": "492cbaa3e0956c1cca3535efc4f58272941657d41e238b42df5ee84141c4b59b"
+        },
+        {
+          "relative_path": "meshes/irb2400/visual/link_1.dae",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/visual/link_1.dae",
+          "size_bytes": 349763,
+          "sha256": "a74441a4701abfabcff8f6bbaaf8ca055d53805e37db6cf02788a32087354389"
+        },
+        {
+          "relative_path": "meshes/irb2400/visual/link_2.dae",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/visual/link_2.dae",
+          "size_bytes": 53656,
+          "sha256": "1b94c4056869eb0298f9ce95f9cf5429dd6f11cd022ec7ff74cff507e31431ad"
+        },
+        {
+          "relative_path": "meshes/irb2400/visual/link_3.dae",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/visual/link_3.dae",
+          "size_bytes": 132556,
+          "sha256": "6f393a7eba0733b93c67c67b3ad6de44af3a25bf783be012972916533e413ee6"
+        },
+        {
+          "relative_path": "meshes/irb2400/visual/link_4.dae",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/visual/link_4.dae",
+          "size_bytes": 101535,
+          "sha256": "3a74f982405de0e41e822349bd46dd3d63eb30e576788716c5a22983b7224886"
+        },
+        {
+          "relative_path": "meshes/irb2400/visual/link_5.dae",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/visual/link_5.dae",
+          "size_bytes": 40309,
+          "sha256": "1a763bd44cad041f0d1ec13b8fb6c6fe01c13b0d3580a7483f060989b6b49d5b"
+        },
+        {
+          "relative_path": "meshes/irb2400/visual/link_6.dae",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/visual/link_6.dae",
+          "size_bytes": 226986,
+          "sha256": "d3caaa06a8754575b58e7fdac54eaee95be8199981b3c3620a2b8a386759d244"
+        },
+        {
+          "relative_path": "meshes/irb2400/collision/base_link.stl",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/collision/base_link.stl",
+          "size_bytes": 12484,
+          "sha256": "72a144efbbd6996d214cb07b7886b3545462dc8e20f3391a4901aa59c950fca1"
+        },
+        {
+          "relative_path": "meshes/irb2400/collision/link_1.stl",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/collision/link_1.stl",
+          "size_bytes": 31884,
+          "sha256": "2b98f6dcd3e02ea65fcad58d3c11a9bd8ccf68bc52c71eff6f4ffd194c5ae8a0"
+        },
+        {
+          "relative_path": "meshes/irb2400/collision/link_2_whole.stl",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/collision/link_2_whole.stl",
+          "size_bytes": 7784,
+          "sha256": "2c3b09dcc8d2c0438249941b3c54e2f927a3611f74fb62f798ccd663c8eae3b4"
+        },
+        {
+          "relative_path": "meshes/irb2400/collision/link_3.stl",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/collision/link_3.stl",
+          "size_bytes": 12184,
+          "sha256": "725137010791be6051b30eab9251370629846cf178cb9f3a45dc499fb79ac84d"
+        },
+        {
+          "relative_path": "meshes/irb2400/collision/link_4.stl",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/collision/link_4.stl",
+          "size_bytes": 12384,
+          "sha256": "866b38c2ca9cedbe3df412e539ba1bf1e132b2b427190d32d2ae73a3a6b7cf2d"
+        },
+        {
+          "relative_path": "meshes/irb2400/collision/link_5.stl",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/collision/link_5.stl",
+          "size_bytes": 4284,
+          "sha256": "8f8cc723ea08c7375c0130aa237a6b1c66dde6e9b4c9bc3965bca04ef8230d17"
+        },
+        {
+          "relative_path": "meshes/irb2400/collision/link_6.stl",
+          "source_url": "https://raw.githubusercontent.com/ros-industrial/abb/kinetic-devel/abb_irb2400_support/meshes/irb2400/collision/link_6.stl",
+          "size_bytes": 15484,
+          "sha256": "286380d4dfb7723de150ed34c374292c3f4519a8f9f1bfcf9892bd53928e25ba"
+        }
+      ]
+    },
+    {
+      "exhibit_id": "planetary-gearbox",
+      "title_zh": "PLG-120 精密行星齿轮减速器",
+      "title_en": "PLG-120 Precision Planetary Gear Reducer",
+      "glb_path": "/models/planetary-gearbox.glb",
+      "source_type": "Engineering Parametric BMesh CAD (True Involute Tooth Profile m=2.5mm, α=20°)",
+      "upstream_project": "Mechanical Universe Parametric CAD Library (tools/model-pipeline/cad_primitives.py)",
+      "upstream_url": "local://tools/model-pipeline/02_build_exhibits_blender.py",
+      "spdx_license": "MIT AND CC0-1.0",
+      "attribution": "Original parametric engineering CAD assembly generated via Blender 5.2 Python BMesh."
+    },
+    {
+      "exhibit_id": "motor-3phase",
+      "title_zh": "YE3-132M 三相异步鼠笼式电动机",
+      "title_en": "YE3-132M Three-Phase Squirrel-Cage Induction Motor",
+      "glb_path": "/models/motor-3phase.glb",
+      "source_type": "Engineering Parametric BMesh CAD (IEC 132 Frame, 36-Slot Stator, 28-Bar Skewed Squirrel Cage)",
+      "upstream_project": "Mechanical Universe Parametric CAD Library",
+      "upstream_url": "local://tools/model-pipeline/02_build_exhibits_blender.py",
+      "spdx_license": "MIT AND CC0-1.0",
+      "attribution": "Original parametric engineering CAD assembly generated via Blender 5.2 Python BMesh."
+    },
+    {
+      "exhibit_id": "engine-4stroke",
+      "title_zh": "DOHC-250 单缸四冲程双顶置凸轮轴内燃机",
+      "title_en": "DOHC-250 Single-Cylinder Four-Stroke DOHC Engine",
+      "glb_path": "/models/engine-4stroke.glb",
+      "source_type": "Engineering Parametric BMesh CAD (Bore 78mm, Stroke 72mm, Conrod 126mm, 4-Valve DOHC)",
+      "upstream_project": "Mechanical Universe Parametric CAD Library",
+      "upstream_url": "local://tools/model-pipeline/02_build_exhibits_blender.py",
+      "spdx_license": "MIT AND CC0-1.0",
+      "attribution": "Original parametric engineering CAD assembly generated via Blender 5.2 Python BMesh."
+    },
+    {
+      "exhibit_id": "aero-turbofan",
+      "title_zh": "TF-900 高涵道比双转子涡扇航空发动机",
+      "title_en": "TF-900 High-Bypass Twin-Spool Turbofan Engine",
+      "glb_path": "/models/aero-turbofan.glb",
+      "source_type": "Engineering Parametric BMesh CAD (18-Blade Swept Fan, 3-LPC, 5-HPC, 16-Nozzle Annular Combustor, 1-HPT, 3-LPT, Concentric N1/N2 Spools)",
+      "upstream_project": "Mechanical Universe Parametric CAD Library",
+      "upstream_url": "local://tools/model-pipeline/02_build_exhibits_blender.py",
+      "spdx_license": "MIT AND CC0-1.0",
+      "attribution": "Original parametric engineering CAD assembly generated via Blender 5.2 Python BMesh."
+    },
+    {
+      "exhibit_id": "watch-escapement",
+      "title_zh": "Calibre-M1 瑞士杠杆式机械表擒纵调速机构",
+      "title_en": "Calibre-M1 Swiss Lever Watch Escapement & Balance Mechanism",
+      "glb_path": "/models/watch-escapement.glb",
+      "source_type": "Engineering Parametric BMesh CAD (15-Tooth Escape Wheel, Ruby Pallet Fork, Glucydur Balance Wheel & Spiral Hairspring)",
+      "upstream_project": "Mechanical Universe Parametric CAD Library",
+      "upstream_url": "local://tools/model-pipeline/02_build_exhibits_blender.py",
+      "spdx_license": "MIT AND CC0-1.0",
+      "attribution": "Original parametric engineering CAD assembly generated via Blender 5.2 Python BMesh."
+    }
+  ]
+}
